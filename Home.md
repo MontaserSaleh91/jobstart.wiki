@@ -14,4 +14,4 @@ Welcome to the jobstart wiki!
 
 * Run php artisan serve
 
-* You can now access your project at localhost:8000 
+* You can now access job start project at localhost:8000 
